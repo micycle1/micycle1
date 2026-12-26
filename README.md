@@ -25,7 +25,7 @@ I like creative coding and have taken a fancy to producing tooling for it.
 | [CircuPack](https://github.com/micycle1/CircuPack) | Computes Euclidean circle packings from triangulations |
 | [grassfire4j](https://github.com/micycle1/grassfire4j) | Straight Skeletons via Kinetic Triangulation, in Java |
 | [wevo4j](https://github.com/micycle1/wevo4j) | Multiplicatively weighted Voronoi diagrams of point sets, in Java |
-| [JOpenVoronoi+](https://github.com/micycle1/jOpenVoronoi) | An extended and improved jOpenVoronoi |
+| [openvoronoi4j](https://github.com/micycle1/openvoronoi4j) | Modern OpenVoronoi in Java |
 | [boneyard](https://github.com/micycle1/boneyard)🚧  | Fast and clean polygon medial axes in Java |
 | [balaban-intersection](https://github.com/micycle1/balaban-intersection) | Balaban's algorithm for finding intersecting segment pairs from a set of line segments |
 | [Dubins-Curves](https://github.com/micycle1/Dubins-Curves) | Path generation for the Dubin's car
