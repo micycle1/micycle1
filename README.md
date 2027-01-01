@@ -30,6 +30,7 @@ I like creative coding and have taken a fancy to producing tooling for it.
 | [balaban-intersection](https://github.com/micycle1/balaban-intersection) | Balaban's algorithm for finding intersecting segment pairs from a set of line segments |
 | [Dubins-Curves](https://github.com/micycle1/Dubins-Curves) | Path generation for the Dubin's car |
 | [Hobby-Curves](https://github.com/micycle1/Hobby-Curves) | John Hobby’s algorithm for producing a smooth curve through a given set of points |
+| [planar-filling-curves](https://github.com/micycle1/planar-filling-curves) | Surface-filling curve flows (via implicit medial axes) | 
 | [repulsive-curves](https://github.com/micycle1/repulsive-curves) | Grow, pack and untangle 2D curves without crossings |
 | [pocket-spirals](https://github.com/micycle1/pocket-spirals) | Spiral fills for polygons |
 | [Clipper2-Java](https://github.com/micycle1/Clipper2-java) | Java port of Clipper2, a Polygon Clipping and Offsetting Library |
